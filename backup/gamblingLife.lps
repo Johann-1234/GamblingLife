@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="gamblingLife.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="2"/>
+        <CursorPos X="42" Y="13"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmGamblingLife"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="uGamblingLifeMain"/>
+        <IsVisibleTab Value="True"/>
+        <CursorPos X="71" Y="8"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="slotmachine.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="slotMachine"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="62" Y="4"/>
+        <UsageCount Value="23"/>
+      </Unit>
+      <Unit>
+        <Filename Value="utils\uSlotmachine.pas"/>
+        <EditorIndex Value="3"/>
+        <CursorPos X="19" Y="17"/>
+        <UsageCount Value="11"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="utils\uaddwinlogvalue.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="uAddWinLogValue"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="38" Y="12"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="20">
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="8" Column="69"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="33" Column="17" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="24" Column="22" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="22" Column="36" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="8" Column="70"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="10" Column="51"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="8" Column="58"/>
+      </Position>
+      <Position>
+        <Filename Value="utils\uSlotmachine.pas"/>
+        <Caret Line="15" Column="48"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="6" Column="29"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="8" Column="73"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="21" Column="65"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="17" Column="27" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="utils\uSlotmachine.pas"/>
+        <Caret Line="5" Column="31"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="20" Column="43" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="33" Column="38" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="26" Column="18" TopLine="9"/>
+      </Position>
+      <Position>
+        <Filename Value="utils\uaddwinlogvalue.pas"/>
+        <Caret Line="22" Column="29"/>
+      </Position>
+      <Position>
+        <Filename Value="gamblingLife.lpr"/>
+        <Caret Line="13" Column="57"/>
+      </Position>
+      <Position>
+        <Filename Value="ugamblinglifemain.pas"/>
+        <Caret Line="8" Column="71"/>
+      </Position>
+      <Position>
+        <Filename Value="utils\uaddwinlogvalue.pas"/>
+        <Caret Line="8" Column="81"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
